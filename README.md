@@ -6,6 +6,64 @@ LODE is a light, fast web browser for **Mac and Windows**. It is built to stay s
 
 This page holds the downloads. LODE's code is kept private.
 
+## LODE in numbers
+
+### A tiny download, ads blocked, a memory limit you set
+
+| Browser | Mac download | Windows download | Blocks ads by itself | Memory limit you choose |
+|---|---|---|---|---|
+| **LODE** | **7.6 MB** | **4.5 MB** | **Yes** | **Yes** |
+| Firefox | 159 MB | 92 MB | Trackers only ¹ | No |
+| Chrome | 276 MB | 166 MB | No ² | No |
+| Brave | 348 MB | 165 MB | Yes | No |
+| Edge | 429 MB | comes with Windows | Trackers only | No |
+| Safari | comes with macOS | not on Windows | Trackers only | No |
+
+- LODE's download is about **36 times smaller than Chrome's**. Installed on a Mac, LODE takes 15 MB and Chrome 753 MB.
+- It is this small because LODE uses the web engine your computer already has (the one inside Safari on a Mac, the one inside Edge on Windows) instead of carrying its own copy. Security fixes for that engine arrive with your normal system updates.
+- Chrome, Edge and Brave put tabs to sleep after a while, and Firefox when memory runs out; only LODE lets you set a size it stays under.
+- Since 2025 Chrome no longer runs the full uBlock Origin, the best-known ad-blocking add-on. LODE's blocker is part of the browser, so no add-on rule change can switch it off.
+
+¹ Firefox has a test ad blocker, switched off and hidden in its advanced settings.
+² Chrome only removes ads on sites Google lists as abusive.
+
+### Light on memory
+
+20 tabs of news, shopping, video and documents on a MacBook Air (M3, 8 GB):
+
+| Browser | Memory used |
+|---|---|
+| Chrome | 3,241 MB |
+| LODE, memory limit set to 250 MB | **222 to 261 MB** (12 to 15 times less) |
+
+- With its normal settings, LODE aims for 700 MB and never goes above 1 GB, less than a third of what Chrome used. Twelve YouTube videos opened at once peaked at 782 MB.
+- How: tabs you haven't looked at in a while go to sleep and wake when you click them (in about 0.2 seconds, with a picture of the page shown at once), and blocked ads never take up memory.
+- With only a few tabs the gap is smaller: 3 pages with nothing asleep yet used 552 MB in LODE and 796 MB in Chrome on Windows (31% less).
+
+### Faster on pages full of ads
+
+Seconds until the page finished loading, two tries each, on the same MacBook Air (Chrome without an ad blocker; "-" means not finished after 25 seconds):
+
+| Site | Chrome | LODE |
+|---|---|---|
+| Forbes | 12.8, - | **1.1, 1.7** |
+| Weather.com | -, - | **1.3, 0.7** |
+| ESPN | 10.2, 1.8 | **1.6, 1.3** |
+| CNN | -, - | **15.2**, - |
+| Chosun | -, 2.7 | 3.9, 3.7 |
+
+LODE was faster on Forbes, Weather.com, ESPN and CNN; on Chosun each browser won one try. On Forbes, ad blocking cuts the page from about 190 downloads to about 35.
+
+### Quick everywhere
+
+- After the first start, LODE opens in about a quarter of a second on a Mac and has its toolbar ready in half a second on Windows.
+- **Ctrl+K** search answers in under 6 ms (thousandths of a second) per key press, across 20,000 history entries.
+- The **Files** panel indexes 100,000 files in about a second and finds one in about 10 ms.
+- Downloads on a Mac use up to 8 connections at once: a 40 MB file took 2.5 seconds instead of 19.1 on a server that slows down each connection (7.5 times faster).
+- An AI assistant reads a whole page in about 15 ms.
+
+*We measured all of this ourselves in November and December 2026, on a MacBook Air (M3, 8 GB) and, for Windows, on a GitHub cloud computer. Download sizes are the files each browser's website offered on 4 December 2026. The internet was unsteady during the page-load test, so those times jump around; the pattern held in both tries.*
+
 ## Download
 
 Open the newest release under **Releases** on this page.
@@ -24,7 +82,7 @@ Open the newest release under **Releases** on this page.
 
 **Stays light with many tabs**
 - Tabs you haven't looked at in a while go to sleep and wake up when you click them (a picture of the page shows at once).
-- A memory limit keeps LODE under the size you choose. In our tests on a Mac, 20 open tabs used about 250 MB in LODE and over 3 GB in Chrome.
+- A memory limit keeps LODE under the size you choose (1 GB unless you change it in Settings).
 - Ads and trackers are blocked before they load.
 
 **Keeps annoyances away**
