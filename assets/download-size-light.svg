@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" role="img" aria-label="Download size on a Mac: LODE 7.6 MB, Firefox 159 MB, Chrome 276 MB, Brave 348 MB, Edge 429 MB">
+<text x="0" y="22" font-size="17" font-weight="600" fill="#1f2328">Download size on a Mac</text>
+<text x="0" y="44" font-size="13" fill="#59636e">MB, smaller is better</text>
+<rect x="92" y="64" width="1" height="182" fill="#d1d9e0"/>
+<text x="80" y="85" font-size="14" text-anchor="end" font-weight="600" fill="#1f2328">LODE</text>
+<path d="M93,70 h6.6 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-6.6 z" fill="#b0522b"/>
+<text x="111.6" y="85" font-size="14" font-weight="600" fill="#1f2328">7.6 MB</text>
+<text x="80" y="121" font-size="14" text-anchor="end" fill="#59636e">Firefox</text>
+<path d="M93,106 h218.4 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-218.4 z" fill="#8c959f"/>
+<text x="323.4" y="121" font-size="14" fill="#59636e">159 MB</text>
+<text x="80" y="157" font-size="14" text-anchor="end" fill="#59636e">Chrome</text>
+<path d="M93,142 h382.0 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-382.0 z" fill="#8c959f"/>
+<text x="487.0" y="157" font-size="14" fill="#59636e">276 MB</text>
+<text x="80" y="193" font-size="14" text-anchor="end" fill="#59636e">Brave</text>
+<path d="M93,178 h482.7 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-482.7 z" fill="#8c959f"/>
+<text x="587.7" y="193" font-size="14" fill="#59636e">348 MB</text>
+<text x="80" y="229" font-size="14" text-anchor="end" fill="#59636e">Edge</text>
+<path d="M93,214 h596.0 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-596.0 z" fill="#8c959f"/>
+<text x="701.0" y="229" font-size="14" fill="#59636e">429 MB</text>
+</svg>
