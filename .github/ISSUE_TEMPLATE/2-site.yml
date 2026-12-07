@@ -1,0 +1,39 @@
+name: A website doesn't work in LODE
+description: A site that works in Chrome or Safari but not in LODE
+title: "[Site] "
+labels: [website]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everything here is public: please share only the site's main address (no links with your account details in them).
+  - type: input
+    id: site
+    attributes:
+      label: Website
+      placeholder: "https://www.canva.com"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What goes wrong?
+      description: For example "says my browser isn't supported", "blank page", "login doesn't work", "video doesn't play".
+    validations:
+      required: true
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Computer
+      options:
+        - Mac
+        - Windows
+    validations:
+      required: true
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: Tried already
+      options:
+        - label: It works in Chrome or Safari
+        - label: It still fails with the ad blocker off for this site (More > This Page > Allow Ads on This Site)

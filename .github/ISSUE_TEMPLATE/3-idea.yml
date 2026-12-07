@@ -1,0 +1,20 @@
+name: An idea or a wish
+description: Something LODE could do, or do better
+title: "[Idea] "
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like LODE to do? What would it help you with?
+    validations:
+      required: true
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Computer you use LODE on
+      multiple: true
+      options:
+        - Mac
+        - Windows

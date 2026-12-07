@@ -13,6 +13,8 @@
   <a href="https://github.com/sgkim32/lode-releases/releases/latest"><b>Download for Mac</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/sgkim32/lode-releases/releases/latest"><b>Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sgkim32/lode-releases/issues/new/choose">Send feedback</a>
 </p>
 
 <br>
@@ -78,5 +80,9 @@ It works only on your computer. Purchases need your yes, and passwords are never
 ## Updates and privacy
 
 LODE updates itself (look for **Update** in the toolbar) and refuses any update that isn't signed. It sends nothing about you: no sign-up, no usage reports.
+
+## Feedback
+
+Something broken, a website that won't work, or an idea? **[Send feedback](https://github.com/sgkim32/lode-releases/issues/new/choose)**: pick a short form, it takes a minute. You need a free GitHub account, and posts are public, so leave out anything personal. [See what others have sent](https://github.com/sgkim32/lode-releases/issues).
 
 <sub>Mac only for now: HTTPS-only, copying text from pictures, saving as PDF. LODE's code is private; this page holds the downloads.</sub>
